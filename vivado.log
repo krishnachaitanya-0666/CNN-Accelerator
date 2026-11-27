@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Sun Nov 22 15:08:54 2026
+# Process ID: 20296
+# Current directory: C:/Users/CHAITU/Mini_project
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17628 C:\Users\CHAITU\Mini_project\mini_project.xpr
+# Log file: C:/Users/CHAITU/Mini_project/vivado.log
+# Journal file: C:/Users/CHAITU/Mini_project\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/CHAITU/Mini_project/mini_project.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:24 ; elapsed = 00:00:20 . Memory (MB): peak = 831.262 ; gain = 125.473
+update_compile_order -fileset sources_1
+set_property top cnn_accelerator_tb_image [current_fileset]
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 22 15:32:10 2026...

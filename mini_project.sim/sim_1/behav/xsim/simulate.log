@@ -1,0 +1,5 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+WARNING: File ifmap.hex referenced on C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v at line 35 cannot be opened for reading. Please ensure that this file is available in the current working directory.
+WARNING: File weights.hex referenced on C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v at line 36 cannot be opened for reading. Please ensure that this file is available in the current working directory.
+WARNING: File bias.hex referenced on C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v at line 37 cannot be opened for reading. Please ensure that this file is available in the current working directory.

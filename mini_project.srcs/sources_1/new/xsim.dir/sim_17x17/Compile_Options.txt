@@ -1,0 +1,1 @@
+"cnn_accelerator_tb_image" -s "sim_17x17" -generic_top "IMG_H=17" -generic_top "IMG_W=17" -L "unisims_ver" -L "simprims_ver" -L "unimacro_ver" --debug "typical" 

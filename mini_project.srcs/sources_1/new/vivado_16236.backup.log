@@ -1,0 +1,52 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Nov 24 07:25:22 2026
+# Process ID: 16236
+# Current directory: C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new
+# Command line: vivado.exe -mode batch -source power_size.tcl -tclargs 42 42
+# Log file: C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/vivado.log
+# Journal file: C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new\vivado.jou
+#-----------------------------------------------------------
+source power_size.tcl
+# set h [lindex $argv 0]
+# set w [lindex $argv 1]
+# open_checkpoint "impl_${h}x${w}.dcp"
+Command: open_checkpoint impl_42x42.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.052 . Memory (MB): peak = 237.309 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 25399 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 2 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'cnn_accelerator_top' is not ideal for floorplanning, since the cellview 'cnn_accelerator_top' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 922.770 ; gain = 116.516
+Restored from archive | CPU: 16.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 922.770 ; gain = 116.516
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1026 instances were transformed.
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 18 instances
+  RAM64M => RAM64M (RAMD64E, RAMD64E, RAMD64E, RAMD64E): 504 instances
+  RAM64X1D => RAM64X1D (RAMD64E, RAMD64E): 504 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2018.2 (64-bit) build 2258646
+open_checkpoint: Time (s): cpu = 00:00:39 ; elapsed = 00:00:45 . Memory (MB): peak = 922.770 ; gain = 693.602
+# create_clock -period 10.000 -name clk [get_ports clk]
+# report_power -file "power_size_${h}x${w}.rpt"
+Command: report_power -file power_size_42x42.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+1 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:03:12 ; elapsed = 00:02:08 . Memory (MB): peak = 1737.789 ; gain = 815.020
+# close_design
+INFO: [Common 17-206] Exiting Vivado at Tue Nov 24 07:28:25 2026...

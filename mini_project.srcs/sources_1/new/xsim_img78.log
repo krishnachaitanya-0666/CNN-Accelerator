@@ -1,0 +1,15 @@
+
+****** xsim v2018.2 (64-bit)
+  **** SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+  **** IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/sim_43x43/xsim_script.tcl
+# xsim {sim_43x43} -testplusarg IFMAP_FILE=ifmap_img78.hex -testplusarg OUTPUT_FILE=output_img78.hex -testplusarg RESULTS_FILE=results_img78.txt -autoloadwcfg -runall
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+run -all
+[TB] Done. cycles=2291. Wrote output_img78.hex and results_img78.txt.
+$finish called at time : 22985 ns : File "C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v" Line 53
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 07:29:13 2026...

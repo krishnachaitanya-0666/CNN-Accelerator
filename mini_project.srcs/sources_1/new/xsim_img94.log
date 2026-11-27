@@ -1,0 +1,13 @@
+
+****** xsim v2018.2 (64-bit)
+  **** SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+  **** IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/sim_20x20/xsim_script.tcl
+# xsim {sim_20x20} -testplusarg IFMAP_FILE=ifmap_img94.hex -testplusarg OUTPUT_FILE=output_img94.hex -testplusarg RESULTS_FILE=results_img94.txt -autoloadwcfg -runall
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+run -all
+[TB] Done. cycles=501. Wrote output_img94.hex and results_img94.txt.
+[TB] TIMEOUT

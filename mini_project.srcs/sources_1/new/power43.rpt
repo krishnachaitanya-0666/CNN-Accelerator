@@ -1,0 +1,851 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date             : Tue Nov 24 07:20:14 2026
+| Host             : DESKTOP-RJ9JHDE running 64-bit major release  (build 9200)
+| Command          : report_power -file power_size_34x34.rpt
+| Design           : cnn_accelerator_top
+| Device           : xc7a100tcsg324-1
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+----------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (W)  | 0.421        |
+| Design Power Budget (W)  | Unspecified* |
+| Power Budget Margin (W)  | NA           |
+| Dynamic (W)              | 0.329        |
+| Device Static (W)        | 0.092        |
+| Effective TJA (C/W)      | 4.6          |
+| Max Ambient (C)          | 83.1         |
+| Junction Temperature (C) | 26.9         |
+| Confidence Level         | Low          |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.052 |        3 |       --- |             --- |
+| Slice Logic              |     0.067 |    71338 |       --- |             --- |
+|   LUT as Logic           |     0.058 |    27111 |     63400 |           42.76 |
+|   F7/F8 Muxes            |     0.005 |    13856 |     63400 |           21.85 |
+|   LUT as Distributed RAM |     0.004 |     2124 |     19000 |           11.18 |
+|   CARRY4                 |    <0.001 |      264 |     15850 |            1.67 |
+|   Register               |    <0.001 |    23319 |    126800 |           18.39 |
+|   Others                 |     0.000 |        3 |       --- |             --- |
+| Signals                  |     0.184 |    42545 |       --- |             --- |
+| DSPs                     |     0.008 |       12 |       240 |            5.00 |
+| I/O                      |     0.017 |      129 |       210 |           61.43 |
+| Static Power             |     0.092 |          |           |                 |
+| Total                    |     0.421 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
++-----------+-------------+-----------+-------------+------------+
+| Vccint    |       1.000 |     0.328 |       0.312 |      0.016 |
+| Vccaux    |       1.800 |     0.020 |       0.001 |      0.018 |
+| Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
+| Vcco18    |       1.800 |     0.012 |       0.008 |      0.004 |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccbram   |       1.000 |     0.000 |       0.000 |      0.000 |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |
++-----------+-------------+-----------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                     |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                 |                                                                                                            |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                           |                                                                                                            |
+|                             |            |                                                        |                                                                                                            |
+| Overall confidence level    | Low        |                                                        |                                                                                                            |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 4.6                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 4.6                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-------+--------+-----------------+
+| Clock | Domain | Constraint (ns) |
++-------+--------+-----------------+
+| clk   | clk    |            10.0 |
++-------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++----------------------------------+-----------+
+| Name                             | Power (W) |
++----------------------------------+-----------+
+| cnn_accelerator_top              |     0.329 |
+|   ifmap_mem_reg_r1_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r1_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r1_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r1_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r1_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r1_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r1_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r1_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r1_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r1_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r1_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r1_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r1_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r1_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r1_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r1_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r1_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r1_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r1_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r1_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r1_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r1_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r1_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r1_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r1_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r1_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r1_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r1_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r2_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r2_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r2_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r2_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r2_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r2_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r2_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r2_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r2_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r2_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r2_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r2_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r2_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r2_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r2_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r2_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r2_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r2_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r2_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r2_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r2_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r2_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r2_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r2_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r2_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r2_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r2_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r2_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r3_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r3_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r3_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r3_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r3_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r3_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r3_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r3_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r3_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r3_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r3_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r3_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r3_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r3_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r3_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r3_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r3_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r3_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r3_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r3_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r3_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r3_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r3_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r3_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r3_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r3_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r3_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r3_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r4_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r4_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r4_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r4_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r4_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r4_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r4_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r4_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r4_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r4_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r4_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r4_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r4_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r4_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r4_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r4_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r4_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r4_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r4_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r4_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r4_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r4_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r4_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r4_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r4_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r4_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r4_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r4_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r5_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r5_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r5_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r5_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r5_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r5_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r5_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r5_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r5_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r5_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r5_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r5_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r5_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r5_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r5_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r5_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r5_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r5_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r5_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r5_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r5_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r5_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r5_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r5_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r5_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r5_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r5_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r5_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r6_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r6_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r6_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r6_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r6_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r6_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r6_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r6_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r6_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r6_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r6_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r6_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r6_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r6_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r6_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r6_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r6_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r6_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r6_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r6_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r6_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r6_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r6_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r6_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r6_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r6_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r6_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r6_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r7_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r7_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r7_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r7_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r7_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r7_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r7_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r7_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r7_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r7_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r7_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r7_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r7_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r7_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r7_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r7_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r7_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r7_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r7_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r7_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r7_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r7_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r7_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r7_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r7_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r7_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r7_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r7_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r8_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r8_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r8_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r8_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r8_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r8_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r8_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r8_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r8_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r8_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r8_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r8_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r8_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r8_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r8_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r8_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r8_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r8_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r8_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r8_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r8_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r8_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r8_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r8_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r8_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r8_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r8_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r8_960_1023_7_7  |    <0.001 |
+|   ifmap_mem_reg_r9_0_63_0_2      |    <0.001 |
+|   ifmap_mem_reg_r9_0_63_3_5      |    <0.001 |
+|   ifmap_mem_reg_r9_0_63_6_6      |    <0.001 |
+|   ifmap_mem_reg_r9_0_63_7_7      |    <0.001 |
+|   ifmap_mem_reg_r9_1024_1087_0_2 |    <0.001 |
+|   ifmap_mem_reg_r9_1024_1087_3_5 |    <0.001 |
+|   ifmap_mem_reg_r9_1024_1087_6_6 |    <0.001 |
+|   ifmap_mem_reg_r9_1024_1087_7_7 |    <0.001 |
+|   ifmap_mem_reg_r9_1088_1151_0_2 |    <0.001 |
+|   ifmap_mem_reg_r9_1088_1151_3_5 |    <0.001 |
+|   ifmap_mem_reg_r9_1088_1151_6_6 |    <0.001 |
+|   ifmap_mem_reg_r9_1088_1151_7_7 |    <0.001 |
+|   ifmap_mem_reg_r9_1152_1215_0_2 |    <0.001 |
+|   ifmap_mem_reg_r9_1152_1215_3_5 |    <0.001 |
+|   ifmap_mem_reg_r9_1152_1215_6_6 |    <0.001 |
+|   ifmap_mem_reg_r9_1152_1215_7_7 |    <0.001 |
+|   ifmap_mem_reg_r9_128_191_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_128_191_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_128_191_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_128_191_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_192_255_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_192_255_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_192_255_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_192_255_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_256_319_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_256_319_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_256_319_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_256_319_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_320_383_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_320_383_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_320_383_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_320_383_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_384_447_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_384_447_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_384_447_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_384_447_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_448_511_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_448_511_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_448_511_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_448_511_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_512_575_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_512_575_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_512_575_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_512_575_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_576_639_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_576_639_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_576_639_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_576_639_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_640_703_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_640_703_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_640_703_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_640_703_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_64_127_0_2    |    <0.001 |
+|   ifmap_mem_reg_r9_64_127_3_5    |    <0.001 |
+|   ifmap_mem_reg_r9_64_127_6_6    |    <0.001 |
+|   ifmap_mem_reg_r9_64_127_7_7    |    <0.001 |
+|   ifmap_mem_reg_r9_704_767_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_704_767_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_704_767_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_704_767_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_768_831_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_768_831_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_768_831_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_768_831_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_832_895_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_832_895_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_832_895_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_832_895_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_896_959_0_2   |    <0.001 |
+|   ifmap_mem_reg_r9_896_959_3_5   |    <0.001 |
+|   ifmap_mem_reg_r9_896_959_6_6   |    <0.001 |
+|   ifmap_mem_reg_r9_896_959_7_7   |    <0.001 |
+|   ifmap_mem_reg_r9_960_1023_0_2  |    <0.001 |
+|   ifmap_mem_reg_r9_960_1023_3_5  |    <0.001 |
+|   ifmap_mem_reg_r9_960_1023_6_6  |    <0.001 |
+|   ifmap_mem_reg_r9_960_1023_7_7  |    <0.001 |
+|   weight_mem_reg_r1_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r1_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r2_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r2_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r3_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r3_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r4_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r4_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r5_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r5_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r6_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r6_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r7_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r7_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r8_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r8_0_15_6_7     |    <0.001 |
+|   weight_mem_reg_r9_0_15_0_5     |    <0.001 |
+|   weight_mem_reg_r9_0_15_6_7     |    <0.001 |
++----------------------------------+-----------+
+
+

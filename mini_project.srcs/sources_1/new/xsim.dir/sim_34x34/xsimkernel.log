@@ -1,0 +1,7 @@
+Running: xsim.dir/sim_34x34/xsimk.exe -runall -simmode gui -testplusarg IFMAP_FILE=ifmap_img91.hex -testplusarg OUTPUT_FILE=output_img91.hex -testplusarg RESULTS_FILE=results_img91.txt -wdb sim_34x34.wdb -simrunnum 0 -socket 50433
+Design successfully loaded
+Design Loading Memory Usage: 5956 KB (Peak: 5956 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 7176 KB (Peak: 7176 KB)
+Simulation CPU Usage: 171 ms

@@ -1,0 +1,16 @@
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe cnn_accelerator_tb_image -s sim_25x25 -generic_top IMG_H=25 -generic_top IMG_W=25 -L unisims_ver -L simprims_ver -L unimacro_ver --debug typical 
+Multi-threading is on. Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-278] actual bit length 32 differs from formal bit length 10 for port ifmap_wr_addr [C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v:21]
+WARNING: [VRFC 10-278] actual bit length 32 differs from formal bit length 4 for port weight_wr_addr [C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v:22]
+WARNING: [VRFC 10-278] actual bit length 4 differs from formal bit length 1 for port bias_wr_addr [C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v:23]
+WARNING: [VRFC 10-278] actual bit length 32 differs from formal bit length 8 for port pooled_rd_addr [C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v:24]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.cnn_accelerator_top(IMG_H=25,IMG...
+Compiling module work.cnn_accelerator_tb_image(IMG_H=2...
+Built simulation snapshot sim_25x25

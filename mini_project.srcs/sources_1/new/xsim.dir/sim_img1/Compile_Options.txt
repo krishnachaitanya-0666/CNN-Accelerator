@@ -1,0 +1,1 @@
+"cnn_accelerator_tb_image" -s "sim_img1" -debug "typical" 

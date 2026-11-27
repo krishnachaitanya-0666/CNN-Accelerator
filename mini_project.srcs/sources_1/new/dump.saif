@@ -1,0 +1,12 @@
+(SAIFILE
+   (SAIFVERSION "2.0")
+   (DIRECTION "backward")
+   (DESIGN )
+   (DATE "Thu Oct  8 09:38:13 2026")
+   (VENDOR "Xilinx, Inc")
+   (PROGRAM_NAME "Vivado Simulator")
+   (VERSION "2018.2")
+   (DIVIDER /)
+   (TIMESCALE  1 ps)
+   (DURATION  0)
+)

@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Nov 24 07:37:56 2026
+# Process ID: 4820
+# Current directory: C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_19x19/xsim_script.tcl}
+# Log file: C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/xsim.log
+# Journal file: C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_19x19/xsim_script.tcl
+# xsim {sim_19x19} -testplusarg IFMAP_FILE=ifmap_img95.hex -testplusarg OUTPUT_FILE=output_img95.hex -testplusarg RESULTS_FILE=results_img95.txt -autoloadwcfg -runall
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+run -all
+[TB] Done. cycles=443. Wrote output_img95.hex and results_img95.txt.
+$finish called at time : 4505 ns : File "C:/Users/CHAITU/Mini_project/mini_project.srcs/sources_1/new/cnn_accelerator_tb_image.v" Line 53
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Nov 24 07:38:00 2026...
